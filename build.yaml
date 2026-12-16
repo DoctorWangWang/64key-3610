@@ -14,7 +14,7 @@
 ---
 include:
   - board: nice_nano_v2
- #    snippet: nrf52840-nosd
+    snippet: nrf52840-nosd
     shield: charybdis_nano_left
   - board: nice_nano_v2
     snippet: studio-rpc-usb-uart 
@@ -23,5 +23,5 @@ include:
     shield: charybdis_nano_right
   
   - board: nice_nano_v2
-   #  snippet: nrf52840-nosd
+    snippet: nrf52840-nosd
     shield: settings_reset
